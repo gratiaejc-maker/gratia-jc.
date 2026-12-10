@@ -1,1 +1,1 @@
-window.GRATIA={"whatsapp":"https://chat.whatsapp.com/DExOzb8QppBGhXMP6Ss5ZN","participants":2000,"tracking":{"metaPixelId":"1504988414783751","ga4Id":"G-NQB7Z99LMG","allowedHosts":["gratiajc.com.br","www.gratiajc.com.br"],"metaClickStandardEvent":""};
+window.GRATIA={"whatsapp":"https://chat.whatsapp.com/L1Ew9ZzqojvCBKN5GphhUt","participants":2000,"tracking":{"metaPixelId":"1504988414783751","ga4Id":"G-NQB7Z99LMG","allowedHosts":["gratiajc.com.br","www.gratiajc.com.br"],"metaClickStandardEvent":""};
